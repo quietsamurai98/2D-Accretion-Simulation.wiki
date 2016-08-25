@@ -2,6 +2,7 @@ CRITICAL BUGS:
   * When two particles get very close, they going each other out to infinity at high speed
 
 NEW FEATURES:
+
 Add collisions
   * When 2 particles come close enough to each other, they become one particle
   * New particle's mass will be equivalent to the sum of the original particles' masses
