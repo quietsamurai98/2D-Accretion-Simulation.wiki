@@ -11,7 +11,7 @@ Add collisions
 Add visual representation of size
   * Radius of particle is proportional to its mass
 
-Add initial disk rotation
+Add initial disk rotation -DONE
   * When the disk of particles is generated, particles are more likely to have an initial velocity tangent to the center
 
 Get simulation settings from user, rather than having them pre-defined in the source code
