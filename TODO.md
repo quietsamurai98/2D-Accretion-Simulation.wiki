@@ -16,3 +16,5 @@ Add initial disk rotation -DONE
 
 Get simulation settings from user, rather than having them pre-defined in the source code
   * Use the console to ask for settings
+
+Rewrite physics engine to use BigDecimal instead of double 
