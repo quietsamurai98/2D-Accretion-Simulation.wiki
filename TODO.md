@@ -8,7 +8,7 @@ Add collisions
   * New particle's mass will be equivalent to the sum of the original particles' masses
   * New particle's momentum will be equivalent to the sum of the original particles' momentums
 
-Add visual representation of size
+Add visual representation of size -DONE
   * Radius of particle is proportional to its mass
 
 Add initial disk rotation -DONE
